@@ -1,0 +1,8 @@
+target/
+.catalog-data/
+.idea/
+.vscode/
+*.iml
+.env
+.DS_Store
+uploads/
